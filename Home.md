@@ -1,13 +1,13 @@
-### Welcome to the Virtical_Lift_System wiki! 
+# Welcome to the Virtical_Lift_System wiki! 
 
 ***
 
-# My Application:
+### My Application:
 
 I chose to implement this system in the form of a model elevator.
 <picture>
  
-## Other Applications:
+### Other Applications:
 
 This system could be modified and implemented into many different applications.
 <examples>
