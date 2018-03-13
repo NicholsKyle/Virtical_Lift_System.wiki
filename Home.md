@@ -13,5 +13,3 @@ This system could be modified and implemented to fit the needs of any applicatio
 * Cranes
 * Winches 
 * Pulley systems
-
-
