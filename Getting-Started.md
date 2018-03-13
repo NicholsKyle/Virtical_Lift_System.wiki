@@ -1,8 +1,6 @@
 ### Components Used
-* Arduino Uno
-   * 
-* PMOD MTDS
-   * 
-* Continuous Servo Motor
-   * 
-* Bread Board
+* [Arduino Uno](https://www.sparkfun.com/products/11021)
+* [Pmod MTDS](https://store.digilentinc.com/pmod-mtds-multi-touch-display-system/)
+* [Continuous Servo Motor](https://www.amazon.com/900-00008-Parallax-Continuous-Rotation-Response/dp/B00B886KSE)
+
+***
