@@ -2,7 +2,7 @@
 
 ***
 
-## My Application:
+# My Application:
 
 I chose to implement this system in the form of a model elevator.
 <picture>
