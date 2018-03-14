@@ -1,7 +1,6 @@
 ## Finished Product
 
-***
-*couldn't figure out why the images were being rotated when downloading them to Github.  
+***  
 
 <img src="https://github.com/NicholsKyle/Virtical_Lift_System/blob/master/Pictures/20180314_115312.jpg" alt="alt text" width="300" height="200">
 
