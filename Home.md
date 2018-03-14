@@ -4,8 +4,7 @@
 
 ### My Application:
 
-I chose to implement this system in the form of a model elevator.
-<picture>
+I chose to implement this system in the form of a model elevator. See [pictures](https://github.com/NicholsKyle/Virtical_Lift_System/wiki/Pictures--and-Wiring-Diagram#finished-product) here.
  
 ### Other Applications:
 
