@@ -1,5 +1,5 @@
 * [Home](https://github.com/NicholsKyle/Virtical_Lift_System/wiki)
 * [Getting Started](https://github.com/NicholsKyle/Virtical_Lift_System/wiki/Getting-Started)
 * [Added Value](https://github.com/NicholsKyle/Virtical_Lift_System/wiki/Value-Added)
-* [Wire Diagram](https://github.com/NicholsKyle/Virtical_Lift_System/wiki/Wire-Diagram)
+* [Pictures /Wiring Diagram](https://github.com/NicholsKyle/Virtical_Lift_System/wiki/Pictures--and-Wiring-Diagram)
 * [References](https://github.com/NicholsKyle/Virtical_Lift_System/wiki/References)
